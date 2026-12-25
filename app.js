@@ -2,16 +2,16 @@ function validateLogin(login, password) {
   if (login === "" || password === "") {
     return "Заполните оба поля";
   }
-  if (login === "ivanov" && password === "student123") {
+  if (login === "shefer" && password === "student123") {
     return "Добро пожаловать!";
   }
   return "Неверный логин или пароль";
 }
 
 console.log("=== Валидация логина ===");
-console.log(validateLogin("", ""));                    // Заполните оба поля
-console.log(validateLogin("ivanov", "wrong"));         // Неверный логин или пароль
-console.log(validateLogin("ivanov", "student123"));    // Добро пожаловать!
+console.log(validateLogin("", ""));
+console.log(validateLogin("shefer", "wrong"));
+console.log(validateLogin("shefer", "student123"));
 
 
 const grades = [
@@ -52,8 +52,8 @@ console.log(getGradesBySemester(grades, 3));
 console.log("\n=== Средний балл по всем ===");
 console.log(getAverageGrade(grades));
 
-console.log("\n=== Средний балл за 3 семестр (ДЗ) ===");
+console.log("\n=== Средний балл за 3 семестр ===");
 console.log(getAverageGradeBySemester(grades, 3));
 
-console.log("\n=== Лучший предмет (ДЗ) ===");
+console.log("\n=== Лучший предмет ===");
 console.log(getBestSubject(grades));
