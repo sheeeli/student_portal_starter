@@ -12,32 +12,26 @@
   </header>
 
   <main class="main">
-    <div class="login-wrap">
-      <form class="login-form">
-        <h1>Вход</h1>
+    <form class="login-form">
+      <h2>Вход</h2>
 
-        <label for="login">Логин</label>
-        <input id="login" type="text">
+      <label for="login">Логин</label>
+      <input id="login" type="text" required>
 
-        <label for="pwd">Пароль</label>
-        <input id="pwd" type="password">
+      <label for="pwd">Пароль</label>
+      <input id="pwd" type="password" required>
 
-        <label class="checkbox-label">
-          <input type="checkbox" id="remember">
-          Запомнить меня
-        </label>
+      <label class="checkbox-label">
+        <input type="checkbox" id="remember">
+        Запомнить меня
+      </label>
 
-        <button type="submit">Войти</button>
-      </form>
-
-      <p id="login-message"></p>
-    </div>
+      <button type="submit">Войти</button>
+    </form>
   </main>
 
   <footer class="footer">
     <p>© 2026 Учебный проект</p>
   </footer>
-
-  <script src="js/app.js" defer></script>
 </body>
 </html>

@@ -140,6 +140,7 @@ body {
   font-weight: 500;
 }
 
+/* === ПОДВАЛ === */
 .footer {
   text-align: center;
   padding: 16px;
@@ -181,208 +182,17 @@ body {
 
 /* === экран шире === */
 @media (min-width: 1200px) {
-  .profile-card { max-width: 900px; padding: 40px; }
-  .profile-card__avatar img { width: 220px; height: 220px; }
-  .profile-field__value { font-size: 17px; }
-}
+  .profile-card {
+    max-width: 900px;
+    padding: 40px;
+  }
 
-#login-message {
-.login-wrap {
-  background: white;
-  padding: 24px;
-  border-radius: 8px;
-  border: 1px solid #ddd;
-  width: 100%;
-  max-width: 360px;
-  display: flex;
-  flex-direction: column;
-}
+  .profile-card__avatar img {
+    width: 180px;
+    height: 180px;
+  }
 
-.login-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-  font-size: 16px;
-  text-align: center;
-  min-height: 24px;
-}
-
-.message--success {
-  color: #000;
-  font-size: 20px;
-  font-weight: bold;
-}
-
-.message--error {
-  color: #D64545;
-  font-size: 16px;
-  font-weight: bold;
-}
-
-.message--success { color: #00A896; font-weight: bold; }
-.message--error   { color: #D64545; font-weight: bold; }
-
-.input--error {
-  border: 2px solid #D64545;
-  background-color: #fff5f5;
-}
-
-.tabs {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 20px;
-  flex-wrap: wrap;
-}
-
-.tab-button {
-  padding: 10px 20px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  background: white;
-  cursor: pointer;
-  font-size: 14px;
-}
-
-.tab-button.is-active {
-  background: #3498db;
-  color: white;
-  border-color: #3498db;
-}
-
-.tab-panel.is-hidden {
-  display: none;
-}
-
-#grades-list {
-  list-style: none;
-  padding: 20px;
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-#grades-list li {
-  padding: 10px 0;
-  border-bottom: 1px solid #eee;
-  font-size: 15px;
-}
-
-#grades-list li:last-child {
-  border-bottom: none;
-}
-
-.contacts-card {
-  background: white;
-  padding: 24px;
-  border-radius: 8px;
-  border: 1px solid #ddd;
-  max-width: 480px;
-}
-
-.contacts-card p {
-  margin-bottom: 10px;
-  font-size: 15px;
-}
-
-
-
-.login-wrap {
-  background: white;
-  padding: 24px;
-  border-radius: 8px;
-  border: 1px solid #ddd;
-  width: 100%;
-  max-width: 360px;
-  display: flex;
-  flex-direction: column;
-}
-
-.login-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-#login-message {
-  margin-top: auto;
-  padding-top: 16px;
-  font-size: 16px;
-  text-align: center;
-  min-height: 24px;
-}
-
-.message--success {
-  color: #000;
-  font-size: 22px;
-  font-weight: bold;
-}
-
-.message--error {
-  color: #D64545;
-  font-size: 16px;
-  font-weight: bold;
-}
-
-.input--error {
-  border: 2px solid #D64545;
-  background-color: #fff5f5;
-}
-
-.tabs {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 20px;
-  flex-wrap: wrap;
-}
-
-.tab-button {
-  padding: 10px 20px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  background: white;
-  cursor: pointer;
-  font-size: 14px;
-}
-
-.tab-button.is-active {
-  background: #3498db;
-  color: white;
-  border-color: #3498db;
-}
-
-.tab-panel.is-hidden {
-  display: none;
-}
-
-#grades-list {
-  list-style: none;
-  padding: 20px;
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-#grades-list li {
-  padding: 10px 0;
-  border-bottom: 1px solid #eee;
-  font-size: 15px;
-}
-
-#grades-list li:last-child {
-  border-bottom: none;
-}
-
-.contacts-card {
-  background: white;
-  padding: 24px;
-  border-radius: 8px;
-  border: 1px solid #ddd;
-  max-width: 480px;
-}
-
-.contacts-card p {
-  margin-bottom: 10px;
-  font-size: 15px;
+  .profile-field__value {
+    font-size: 17px;
+  }
 }
